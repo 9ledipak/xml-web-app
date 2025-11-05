@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<library>
+  <book>
+    <title>Introduction to XML</title>
+    <author>Jane Doe</author>
+    <year>2020</year>
+  </book>
+  <book>
+    <title>Learning Web Development</title>
+    <author>John Smith</author>
+    <year>2021</year>
+  </book>
+  <book>
+    <title>Advanced HTML & CSS</title>
+    <author>Emily Johnson</author>
+    <year>2022</year>
+  </book>
+</library>
